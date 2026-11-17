@@ -1,27 +1,22 @@
 vim.g.mapleader = " "
 vim.keymap.set("n", "<leader>pv", vim.cmd.Ex)
 
-
-vim.api.nvim_set_keymap('n', '<leader>do', '<cmd>lua vim.diagnostic.open_float()<CR>', { noremap = true, silent = true })
-vim.api.nvim_set_keymap('n', '<leader>d[', '<cmd>lua vim.diagnostic.goto_prev()<CR>', { noremap = true, silent = true })
-vim.api.nvim_set_keymap('n', '<leader>d]', '<cmd>lua vim.diagnostic.goto_next()<CR>', { noremap = true, silent = true })
-
+-- Built-in since 0.11: K, grn, gra, grr, gri, gO, <C-s> (insert), [d / ]d, <C-w>d
 vim.api.nvim_create_autocmd('LspAttach', {
   callback = function(args)
-    local bufnr = args.buf
     local map = function(mode, lhs, rhs, desc)
-      vim.keymap.set(mode, lhs, rhs, { buffer = bufnr, desc = desc })
+      vim.keymap.set(mode, lhs, rhs, { buffer = args.buf, desc = desc })
     end
-    map('n', '<leader> do', vim.diagnostic.open_float, 'open diagnostic float menu')
-    map('n', 'K', vim.lsp.buf.hover, 'LSP Hover')
-    map('n', 'gd', vim.lsp.buf.definition, 'Go to definition')
+    local tb = require('telescope.builtin')
+    map('n', 'gd', tb.lsp_definitions, 'Go to definition')
     map('n', 'gD', vim.lsp.buf.declaration, 'Go to declaration')
-    map('n', 'gi', vim.lsp.buf.implementation, 'Go to implementation')
-    map('n', 'gr', vim.lsp.buf.references, 'References')
-    map('n', '<leader>rn', vim.lsp.buf.rename, 'Rename symbol')
-    map({ 'n', 'v' }, '<leader>ca', vim.lsp.buf.code_action, 'Code action')
-    map('n', '<leader>f', function()
-      vim.lsp.buf.format({ async = true })
-    end, 'Format buffer')
+    map('n', 'gy', tb.lsp_type_definitions, 'Go to type definition')
+    map('n', 'grr', tb.lsp_references, 'References')
+    map('n', 'gri', tb.lsp_implementations, 'Implementations')
+    map('n', '<leader>ws', tb.lsp_dynamic_workspace_symbols, 'Workspace symbols')
+    map('n', '<leader>cf', function() vim.lsp.buf.format({ async = true }) end, 'Format buffer')
+    map('n', '<leader>th', function()
+      vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled({ bufnr = args.buf }), { bufnr = args.buf })
+    end, 'Toggle inlay hints')
   end,
 })
