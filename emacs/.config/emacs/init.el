@@ -102,4 +102,31 @@
  '(TeX-view-program-selection
    '(((output-dvi has-no-display-manager) "dvi2tty")
      ((output-dvi style-pstricks) "dvips and gv") (output-dvi "xdvi")
-     (output-pdf "PDF Tools") (output-html "xdg-open"))))
+     (output-pdf "PDF Tools") (output-html "xdg-open")))
+ '(org-agenda-files '("~/TODO.org"))
+ '(package-selected-packages
+   '(## auctex dashboard dired-auto-readme dired-git-info doom-modeline
+	haskell-mode inhibit-mouse jetbrains-darcula-theme lsp-haskell
+	lsp-mode magit nerd-icons-dired org-modern pdf-tools
+	simple-httpd)))
+
+
+;; Mouse inhibition
+(use-package inhibit-mouse
+  :custom
+  ;; Disable highlighting of clickable text such as URLs and hyperlinks when
+  ;; hovered by the mouse pointer.
+  (inhibit-mouse-adjust-mouse-highlight t)
+
+  ;; Disables the use of tooltips (show-help-function) during mouse events.
+  (inhibit-mouse-adjust-show-help-function t)
+
+  :init
+  (if (daemonp)
+      (add-hook 'server-after-make-frame-hook #'inhibit-mouse-mode)
+    (inhibit-mouse-mode 1)))
+
+
+;; org
+(with-eval-after-load 'org (global-org-modern-mode))
+(setq org-tag-alist '(("arch" . ?a) ("server" . ?s) ("windows" . ?w) ("laptop" . ?l))) 

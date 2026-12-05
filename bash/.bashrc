@@ -16,6 +16,8 @@ PS1='[\u@\h \W]\$ '
 ################
 export PATH="$HOME/.local/bin/:$PATH"
 export PATH="$HOME/.cargo/bin:$PATH"
+export GEM_HOME="$(ruby -e 'puts Gem.user_dir')"
+export PATH="$PATH:$GEM_HOME/bin"
 
 #################
 ### powerline ###
@@ -25,3 +27,5 @@ export PATH="$HOME/.cargo/bin:$PATH"
 # POWERLINE_BASH_CONTINUATION=1
 # POWERLINE_BASH_SELECT=1
 # . /usr/share/powerline/bindings/bash/powerline.sh
+
+. "$HOME/.local/bin/env"
