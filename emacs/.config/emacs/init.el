@@ -6,7 +6,11 @@
                                 '("melpa" . "https://melpa.org/packages/") t)
 (package-initialize)
 (unless package-archive-contents
- (package-refresh-contents))
+  (package-refresh-contents))
+
+(setq use-package-always-ensure t)
+
+(setq custom-file (locate-user-emacs-file "custom.el")) (load custom-file t)
 
 (use-package jetbrains-darcula-theme
   :config
@@ -66,11 +70,6 @@
 ;; (setq org-startup-folded t)
 
 
- '(package-selected-packages
-   '(auctex dashboard dired-auto-readme dired-git-info doom-modeline
-	    jetbrains-darcula-theme magit nerd-icons-dired
-	    simple-httpd))
-
 
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
@@ -86,14 +85,6 @@
 (setq +latex-viewers '(pdf-tools))
 
 
-
- ;; If you edit it by hand, you could mess it up, so be careful.
- ;; Your init file should contain only one such instance.
- ;; If there is more than one, they won't work right.
- '(package-selected-packages
-   '(auctex dashboard dired-auto-readme dired-git-info doom-modeline
-	    jetbrains-darcula-theme magit nerd-icons-dired pdf-tools
-	    simple-httpd))
 (custom-set-variables
  ;; custom-set-variables was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
@@ -106,8 +97,8 @@
  '(org-agenda-files '("~/TODO.org"))
  '(package-selected-packages
    '(## auctex dashboard dired-auto-readme dired-git-info doom-modeline
-	haskell-mode inhibit-mouse jetbrains-darcula-theme lsp-haskell
-	lsp-mode magit nerd-icons-dired org-modern pdf-tools
+	 inhibit-mouse jetbrains-darcula-theme
+	 magit nerd-icons-dired org-modern pdf-tools
 	simple-httpd)))
 
 
@@ -130,3 +121,38 @@
 ;; org
 (with-eval-after-load 'org (global-org-modern-mode))
 (setq org-tag-alist '(("arch" . ?a) ("server" . ?s) ("windows" . ?w) ("laptop" . ?l))) 
+
+
+;;LSP
+;; In-buffer completion popup (works in the C-c ' buffer and in normal .el files)
+(use-package corfu
+  :ensure t
+  :custom
+  (corfu-auto t)            ; show the popup automatically while typing
+  (corfu-auto-delay 0.2)
+  (corfu-auto-prefix 2)
+  :init (global-corfu-mode))
+
+;; Better minibuffer completion for M-x, describe-function, etc.
+(use-package vertico :ensure t :init (vertico-mode))
+(use-package marginalia :ensure t :init (marginalia-mode))   ; docstrings next to candidates
+(use-package orderless
+  :ensure t
+  :custom (completion-styles '(orderless basic)))
+
+;; Error checking for Elisp
+(add-hook 'emacs-lisp-mode-hook #'flymake-mode)
+;; Org's C-c ' buffers aren't real files, so stop checkdoc nagging about file headers there
+(add-hook 'org-src-mode-hook
+          (lambda ()
+            (when (derived-mode-p 'emacs-lisp-mode)
+              (remove-hook 'flymake-diagnostic-functions #'elisp-flymake-checkdoc t))))
+
+;; Keep paren-depth readable
+(use-package rainbow-delimiters
+  :ensure t
+  :hook (emacs-lisp-mode . rainbow-delimiters-mode))
+
+;; Org source-block comfort
+(setq org-src-window-setup 'current-window        ; C-c ' opens the block in the current window
+      org-edit-src-content-indentation 0)
