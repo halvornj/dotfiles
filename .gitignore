@@ -1,2 +1,14 @@
 emacs/.config/emacs/eln-cache
 emacs/.config/emacs/elpa
+
+# emacs runtime state, per-machine
+emacs/.config/emacs/auto-save-list/
+emacs/.config/emacs/emacs-eat/
+emacs/.config/emacs/nerd_fonts/
+emacs/.config/emacs/org-persist/
+emacs/.config/emacs/server/
+emacs/.config/emacs/transient/
+emacs/.config/emacs/url/
+emacs/.config/emacs/projects
+emacs/.config/emacs/recentf
+emacs/.config/emacs/*~
