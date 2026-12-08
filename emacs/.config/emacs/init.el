@@ -156,3 +156,9 @@
 ;; Org source-block comfort
 (setq org-src-window-setup 'current-window        ; C-c ' opens the block in the current window
       org-edit-src-content-indentation 0)
+
+;; C# via eglot. eglot already knows to look for an omnisharp/OmniSharp/csharp-ls
+;; executable on `exec-path'; just make one available on each machine.
+(use-package eglot
+  :ensure nil
+  :hook (csharp-mode . eglot-ensure))
