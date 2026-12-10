@@ -16,7 +16,7 @@
   :config
   (load-theme 'jetbrains-darcula t))
 
-(require 'dashboard)
+(use-package dashboard :ensure t)
 (dashboard-setup-startup-hook)
 (setq initial-buffer-choice (lambda () (get-buffer-create dashboard-buffer-name)))
 (setq dashboard-display-icons-p t)     ; display icons on both GUI and terminal
@@ -25,9 +25,9 @@
 (setq dashboard-vertically-center-content t)
 
 ;; !IMPORTANT! run M-x nerd-icons-install-fonts.
-(require 'nerd-icons)
+(use-package nerd-icons :ensure t)
 (setq nerd-icons-color-icons nil) ;; disable color icons.
-(require 'nerd-icons-dired) ;; icons for dired
+(use-package nerd-icons-dired :ensure t) ;; icons for dired
 (add-hook 'dired-mode-hook #'nerd-icons-dired-mode)
 
 ;; (global-hl-line-mode)
@@ -43,27 +43,27 @@
 (setq auto-save-default nil)
 (setq sgml-quick-keys 'close)
 
-(require 'simple-httpd)
+(use-package simple-httpd :ensure t)
 
-(require 'magit)
+(use-package magit :ensure t)
 
 (define-key global-map (kbd "C-c g") 'magit-status)
 
 ;; modeline
-(require 'doom-modeline)
+(use-package doom-modeline :ensure t)
 (doom-modeline-mode 1)
 ;;(setq doom-modeline-major-mode-icon 0)
 ;; (setq doom-modeline-major-mode-color-icon nil)
 
 
 ;; dired auto-readme
-(require 'dired-auto-readme)
+(use-package dired-auto-readme :ensure t)
 (setq dired-auto-readme-file '("manifest\\W" ;; lets exclude manifest.jar
                                "readme\\.\\(org\\|rst\\|md\\|markdown\\)"))
 (add-hook 'dired-mode-hook 'dired-auto-readme-mode)
 
 ;; dired git info
-(require 'dired-git-info)
+(use-package dired-git-info :ensure t)
 (add-hook 'dired-after-readin-hook 'dired-git-info-auto-enable)
 
 ;; org mode
@@ -80,8 +80,8 @@
 
 
 ;; LaTeX
-(require 'pdf-tools)
-(require 'auctex)
+(use-package pdf-tools :ensure t)
+(use-package auctex :ensure t)
 (setq +latex-viewers '(pdf-tools))
 
 
@@ -157,8 +157,14 @@
 (setq org-src-window-setup 'current-window        ; C-c ' opens the block in the current window
       org-edit-src-content-indentation 0)
 
-;; C# via eglot. eglot already knows to look for an omnisharp/OmniSharp/csharp-ls
-;; executable on `exec-path'; just make one available on each machine.
+
 (use-package eglot
   :ensure nil
   :hook (csharp-mode . eglot-ensure))
+
+
+;; pele (mermaid in org)
+(add-to-list 'load-path (expand-file-name "./pele/pele.el"))
+(require 'pele)
+(add-hook 'org-mode-hook #'pele-org-mode)
+
