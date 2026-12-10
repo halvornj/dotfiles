@@ -164,7 +164,7 @@
 
 
 ;; pele (mermaid in org)
-(add-to-list 'load-path (expand-file-name "./pele/pele.el"))
-(require 'pele)
+(use-package pele
+  :load-path "./pele/pele.el")
 (add-hook 'org-mode-hook #'pele-org-mode)
 
