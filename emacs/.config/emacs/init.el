@@ -12,6 +12,9 @@
 
 (setq custom-file (locate-user-emacs-file "custom.el")) (load custom-file t)
 
+;;machine-spesific settings
+(load (expand-file-name "local.el" user-emacs-directory) :noerror :nomessage)
+ 
 (use-package jetbrains-darcula-theme
   :config
   (load-theme 'jetbrains-darcula t))
@@ -94,7 +97,6 @@
    '(((output-dvi has-no-display-manager) "dvi2tty")
      ((output-dvi style-pstricks) "dvips and gv") (output-dvi "xdvi")
      (output-pdf "PDF Tools") (output-html "xdg-open")))
- '(org-agenda-files '("~/TODO.org"))
  '(package-selected-packages
    '(## auctex dashboard dired-auto-readme dired-git-info doom-modeline
 	 inhibit-mouse jetbrains-darcula-theme
@@ -121,6 +123,10 @@
 ;; org
 (with-eval-after-load 'org (global-org-modern-mode))
 (setq org-tag-alist '(("arch" . ?a) ("server" . ?s) ("windows" . ?w) ("laptop" . ?l))) 
+(global-set-key (kbd "C-c l") #'org-store-link)
+(global-set-key (kbd "C-c a") #'org-agenda)
+(global-set-key (kbd "C-c c") #'org-capture)
+(setq org-agenda-include-diary t)
 
 
 ;;LSP
