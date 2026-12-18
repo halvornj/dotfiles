@@ -13,6 +13,8 @@
 (setq custom-file (locate-user-emacs-file "custom.el")) (load custom-file t)
 
 ;;machine-spesific settings
+;; these include paths for agenda and similar files,
+;; and machine-relevant captures
 (load (expand-file-name "local.el" user-emacs-directory) :noerror :nomessage)
  
 (use-package jetbrains-darcula-theme
@@ -127,6 +129,10 @@
 (global-set-key (kbd "C-c a") #'org-agenda)
 (global-set-key (kbd "C-c c") #'org-capture)
 (setq org-agenda-include-diary t)
+
+;; cookbook!
+(use-package org-chef
+  :ensure t)
 
 
 ;;LSP

@@ -1,0 +1,16 @@
+[Unit]
+Description=rclone mount of WebDAV notes
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=notify
+ExecStartPre=/usr/bin/mkdir -p %h/notes
+ExecStart=/usr/bin/rclone mount homeserver-dav:priv/notes %h/notes \
+    --vfs-cache-mode writes
+ExecStop=/usr/bin/fusermount3 -u %h/notes
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target
