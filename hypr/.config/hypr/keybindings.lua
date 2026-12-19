@@ -30,7 +30,7 @@ end
 
 -- SCREENSHOTTING
 hl.bind(mainMod .. "+ PRINT", hl.dsp.exec_cmd("hyprshot -m window"))
-hl.bind(mainMod .. "+ V", hl.dsp.exec_cmd("clipman --notify pick --tool rofi -T \'-i\' --no-err-on-no-selection && wl-paste"))
+hl.bind(mainMod .. "+ V", hl.dsp.exec_cmd("clipman --notify pick --tool rofi -T \'-i\' --no-err-on-no-selection && wtype -M ctrl v -m ctrl"))
 hl.bind("PRINT", hl.dsp.exec_cmd("hyprshot -m output"))
 hl.bind(mainMod .. "+ SHIFT + PRINT", hl.dsp.exec_cmd("hyprshot -m region"))
 

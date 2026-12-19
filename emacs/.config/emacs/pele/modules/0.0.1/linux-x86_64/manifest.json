@@ -1,0 +1,278 @@
+{
+  "version": "0.0.1",
+  "moduleABI": 1,
+  "platform": "linux",
+  "architecture": "x86_64",
+  "minimumSystem": {
+    "glibc": "2.35"
+  },
+  "textBackend": "pango",
+  "packages": {
+    "libx11-6:amd64": {
+      "version": "2:1.7.5-1ubuntu0.4",
+      "source": "libx11",
+      "sourceVersion": "2:1.7.5-1ubuntu0.4"
+    },
+    "libxau6:amd64": {
+      "version": "1:1.0.9-1build5",
+      "source": "libxau",
+      "sourceVersion": "1:1.0.9-1build5"
+    },
+    "libxdmcp6:amd64": {
+      "version": "1:1.1.3-0ubuntu5",
+      "source": "libxdmcp",
+      "sourceVersion": "1:1.1.3-0ubuntu5"
+    },
+    "libxext6:amd64": {
+      "version": "2:1.3.4-1build1",
+      "source": "libxext",
+      "sourceVersion": "2:1.3.4-1build1"
+    },
+    "libxrender1:amd64": {
+      "version": "1:0.9.10-1build4",
+      "source": "libxrender",
+      "sourceVersion": "1:0.9.10-1build4"
+    },
+    "libblkid1:amd64": {
+      "version": "2.37.2-4ubuntu3.6",
+      "source": "util-linux",
+      "sourceVersion": "2.37.2-4ubuntu3.6"
+    },
+    "libbrotli1:amd64": {
+      "version": "1.0.9-2ubuntu0.1",
+      "source": "brotli",
+      "sourceVersion": "1.0.9-2ubuntu0.1"
+    },
+    "libbsd0:amd64": {
+      "version": "0.11.5-1",
+      "source": "libbsd",
+      "sourceVersion": "0.11.5-1"
+    },
+    "libcairo2:amd64": {
+      "version": "1.16.0-5ubuntu2.1",
+      "source": "cairo",
+      "sourceVersion": "1.16.0-5ubuntu2.1"
+    },
+    "libdatrie1:amd64": {
+      "version": "0.2.13-2",
+      "source": "libdatrie",
+      "sourceVersion": "0.2.13-2"
+    },
+    "libexpat1:amd64": {
+      "version": "2.4.7-1ubuntu0.9",
+      "source": "expat",
+      "sourceVersion": "2.4.7-1ubuntu0.9"
+    },
+    "libffi8:amd64": {
+      "version": "3.4.2-4",
+      "source": "libffi",
+      "sourceVersion": "3.4.2-4"
+    },
+    "libfontconfig1:amd64": {
+      "version": "2.13.1-4.2ubuntu5",
+      "source": "fontconfig",
+      "sourceVersion": "2.13.1-4.2ubuntu5"
+    },
+    "libfreetype6:amd64": {
+      "version": "2.11.1+dfsg-1ubuntu0.4",
+      "source": "freetype",
+      "sourceVersion": "2.11.1+dfsg-1ubuntu0.4"
+    },
+    "libfribidi0:amd64": {
+      "version": "1.0.8-2ubuntu3.1",
+      "source": "fribidi",
+      "sourceVersion": "1.0.8-2ubuntu3.1"
+    },
+    "libglib2.0-0:amd64": {
+      "version": "2.72.4-0ubuntu2.11",
+      "source": "glib2.0",
+      "sourceVersion": "2.72.4-0ubuntu2.11"
+    },
+    "libgraphite2-3:amd64": {
+      "version": "1.3.14-1ubuntu0.1",
+      "source": "graphite2",
+      "sourceVersion": "1.3.14-1ubuntu0.1"
+    },
+    "libharfbuzz0b:amd64": {
+      "version": "2.7.4-1ubuntu3.2",
+      "source": "harfbuzz",
+      "sourceVersion": "2.7.4-1ubuntu3.2"
+    },
+    "libmd0:amd64": {
+      "version": "1.0.4-1build1",
+      "source": "libmd",
+      "sourceVersion": "1.0.4-1build1"
+    },
+    "libmount1:amd64": {
+      "version": "2.37.2-4ubuntu3.6",
+      "source": "util-linux",
+      "sourceVersion": "2.37.2-4ubuntu3.6"
+    },
+    "libpango-1.0-0:amd64": {
+      "version": "1.50.6+ds-2ubuntu1",
+      "source": "pango1.0",
+      "sourceVersion": "1.50.6+ds-2ubuntu1"
+    },
+    "libpangocairo-1.0-0:amd64": {
+      "version": "1.50.6+ds-2ubuntu1",
+      "source": "pango1.0",
+      "sourceVersion": "1.50.6+ds-2ubuntu1"
+    },
+    "libpangoft2-1.0-0:amd64": {
+      "version": "1.50.6+ds-2ubuntu1",
+      "source": "pango1.0",
+      "sourceVersion": "1.50.6+ds-2ubuntu1"
+    },
+    "libpcre3:amd64": {
+      "version": "2:8.39-13ubuntu0.22.04.1",
+      "source": "pcre3",
+      "sourceVersion": "2:8.39-13ubuntu0.22.04.1"
+    },
+    "libpcre2-8-0:amd64": {
+      "version": "10.39-3ubuntu0.2",
+      "source": "pcre2",
+      "sourceVersion": "10.39-3ubuntu0.2"
+    },
+    "libpixman-1-0:amd64": {
+      "version": "0.40.0-1ubuntu0.22.04.1",
+      "source": "pixman",
+      "sourceVersion": "0.40.0-1ubuntu0.22.04.1"
+    },
+    "libpng16-16:amd64": {
+      "version": "1.6.37-3ubuntu0.7",
+      "source": "libpng1.6",
+      "sourceVersion": "1.6.37-3ubuntu0.7"
+    },
+    "libselinux1:amd64": {
+      "version": "3.3-1build2",
+      "source": "libselinux",
+      "sourceVersion": "3.3-1build2"
+    },
+    "libthai0:amd64": {
+      "version": "0.1.29-1build1",
+      "source": "libthai",
+      "sourceVersion": "0.1.29-1build1"
+    },
+    "libuuid1:amd64": {
+      "version": "2.37.2-4ubuntu3.6",
+      "source": "util-linux",
+      "sourceVersion": "2.37.2-4ubuntu3.6"
+    },
+    "libxcb-render0:amd64": {
+      "version": "1.14-3ubuntu3",
+      "source": "libxcb",
+      "sourceVersion": "1.14-3ubuntu3"
+    },
+    "libxcb-shm0:amd64": {
+      "version": "1.14-3ubuntu3",
+      "source": "libxcb",
+      "sourceVersion": "1.14-3ubuntu3"
+    },
+    "libxcb1:amd64": {
+      "version": "1.14-3ubuntu3",
+      "source": "libxcb",
+      "sourceVersion": "1.14-3ubuntu3"
+    },
+    "zlib1g:amd64": {
+      "version": "1:1.2.11.dfsg-2ubuntu9.2",
+      "source": "zlib",
+      "sourceVersion": "1:1.2.11.dfsg-2ubuntu9.2"
+    }
+  },
+  "dependencySources": "pele-native-0.0.1-linux-x86_64-sources.tar.gz",
+  "files": {
+    "lib/libX11.so.6": "90bc7172e7fa537d864f2cd1fc9c0f83a63a010c9a235d3231c852c6a39a1f83",
+    "lib/libXau.so.6": "fff0aa0b001c1c5c131e6a2aa3e6485cfa1bfb18af6dd655017fb2311189cdae",
+    "lib/libXdmcp.so.6": "801d28f06138433f888c53a279468ff1f1f7fd70ad8000f7bcd4d56fd899c8e9",
+    "lib/libXext.so.6": "4b3ea3a609e7f7ee08f2e1aa0e6182b03f40942d76550a6f8db38b335b8bc9e2",
+    "lib/libXrender.so.1": "d2a65be1ccfbec9cfb84c1ba2251f0510015f69d3a47d08eb253b7f7d417b276",
+    "lib/libblkid.so.1": "cc27fb5ea763cf7407c47664c7943ca1626012fb1146c08c537a46ada89766be",
+    "lib/libbrotlicommon.so.1": "24e42285dd047b24c5c0f9d00f716fd01d0b41f3eabd8268d73cf56adf125a0b",
+    "lib/libbrotlidec.so.1": "4c9c028bed84f5df43031ac987479913260b19dd61d25c10d8b0388adf9711a7",
+    "lib/libbsd.so.0": "23bcf36c52c6f1d0d23ff2d8e618eb3910945b1c367360b5d8756102c40c433c",
+    "lib/libcairo.so.2": "a15a71ff65fd92505c3d496091f355910aa31645eb9c783447551f788fdae16d",
+    "lib/libdatrie.so.1": "1ecf717b199c8544e9ec9aa676ef5379b9456c7783c6af1ff6a58d9d40ee111e",
+    "lib/libexpat.so.1": "2604d2f8d0f28ff133eab9449b07aaf9248fde5227e5a6961cf641d750eda4c7",
+    "lib/libffi.so.8": "72dc715bd3c1d3b84aac3f26bf884172f7ded0e0756dde4b3c40a8e52609a4a2",
+    "lib/libfontconfig.so.1": "695fa102b74882be4426a9da365e9ba036b33450f06cb3256aeb9d11c2246910",
+    "lib/libfreetype.so.6": "a5a98f2ab835559c192d8c5daa65c5f1770421e3074c31b46fd0438529199887",
+    "lib/libfribidi.so.0": "0120eed2e2f3f097624d398001357d278689e9ac40291793de71d0ff1386c8dc",
+    "lib/libgio-2.0.so.0": "df4508f6beff9a2b1e6d57c99dd5f2e37c9e01b16b199c9f2a153902a6a16ba0",
+    "lib/libglib-2.0.so.0": "4eb012c11842d59e49c954f761bddd77958aeab12bb753860274db95cc75c0e1",
+    "lib/libgmodule-2.0.so.0": "1c76843397fb97fa468bf47a9556182844056250d9e2eb4ad08d17852de721c4",
+    "lib/libgobject-2.0.so.0": "782bc62e0efa1512a6a31dd8a256604c7d87c8f9de638568a89da4e11246a111",
+    "lib/libgraphite2.so.3": "ea7bb5426fc0b15ea7efeabd5171128952091529cbba420f76564b12e8db59fe",
+    "lib/libharfbuzz.so.0": "30654d268de3c114f72967ab5ff90b4fcfb8e2733f402af8b482e85f8451dd23",
+    "lib/libmd.so.0": "0a7d795f54e8b83a4449e54546d5819e882797b17fdec6e4b0ed6c4f316f57d0",
+    "lib/libmount.so.1": "3bbcb2e270fac34d66586cae84231aee2a3726f4ebd193bcf5246d66380d2189",
+    "lib/libpango-1.0.so.0": "e53ebce054865194cf78566cf970b3f226d2c471088ece6837560aca3a6b509f",
+    "lib/libpangocairo-1.0.so.0": "beecac3cf44b4fdb2b629193cb829085fbf367b0ca53864bbe2f9eb88c946454",
+    "lib/libpangoft2-1.0.so.0": "63c72f6a951042ca86c1047ea8e54b0533859f2818ea3277a4fdca6118c97ad2",
+    "lib/libpcre.so.3": "9e20aa7e6869c96f1042b9882c4fc76182781b40c98698954d30552cf4aef47c",
+    "lib/libpcre2-8.so.0": "4acbc5fbba080c1e6ad0676124e4dd5c74cb3a081c5826e9df4ed7fe3aa8bee6",
+    "lib/libpixman-1.so.0": "f92a6092b9f53093a566950e083540db8fab17411522047c7a1245ef27a69988",
+    "lib/libpng16.so.16": "335afe57aa79cff6725b3e5ca084a69b887ad19477d6555c9f41230c0f2934f3",
+    "lib/libselinux.so.1": "6df62a963fa83e508ff7e435182ccb69f903d9f1918927b0d905f51aae17ef73",
+    "lib/libthai.so.0": "2a261408b07cfa0e4c8e0c19b3c7c5800c92d77ee4b65ebd249f9183d6d316c5",
+    "lib/libuuid.so.1": "e298890455b3ae2dff536caef4036a1c9be620b5dcdf897009333c5de52cf452",
+    "lib/libxcb-render.so.0": "bc1858caae3b5dbcbb220ccb4f980492b4c406cbe1abccb0d9c5eac742b34939",
+    "lib/libxcb-shm.so.0": "36133c64478822fa4574ed2232ab8b7f306f3b8d12d7d51285bfd1458271660c",
+    "lib/libxcb.so.1": "368ec8155e07b2fbcadcb4450db839f8165ff0a9c22ab428f486f2498a259f1e",
+    "lib/libz.so.1": "1e18dee4109fe823d2fe8a2432c6f263275a6e0ded1c1aeeefe102d135c41a6b",
+    "licenses/common-licenses/Apache-2.0": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/common-licenses/Artistic": "b7fd9b73ea99602016a326e0b62e6646060d18febdd065ceca8bb482208c3d88",
+    "licenses/common-licenses/BSD": "5d588eb3b157d52112afea935c88a7ff9efddc1e2d95a42c25d3b96ad9055008",
+    "licenses/common-licenses/CC0-1.0": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "licenses/common-licenses/GFDL": "4748f03ed2dbcc14cde6ebc30799899c403e356a7465dc30fcf2b80c45fc0059",
+    "licenses/common-licenses/GFDL-1.2": "56976e64523fa1e68db4e6f464f5b2cb89d7d08f54b1d012e317b8db286b3faf",
+    "licenses/common-licenses/GFDL-1.3": "4748f03ed2dbcc14cde6ebc30799899c403e356a7465dc30fcf2b80c45fc0059",
+    "licenses/common-licenses/GPL": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+    "licenses/common-licenses/GPL-1": "d77d235e41d54594865151f4751e835c5a82322b0e87ace266567c3391a4b912",
+    "licenses/common-licenses/GPL-2": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "licenses/common-licenses/GPL-3": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+    "licenses/common-licenses/LGPL": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+    "licenses/common-licenses/LGPL-2": "b7993225104d90ddd8024fd838faf300bea5e83d91203eab98e29512acebd69c",
+    "licenses/common-licenses/LGPL-2.1": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+    "licenses/common-licenses/LGPL-3": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+    "licenses/common-licenses/MPL-1.1": "f849fc26a7a99981611a3a370e83078deb617d12a45776d6c4cada4d338be469",
+    "licenses/common-licenses/MPL-2.0": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85",
+    "licenses/libblkid1-amd64/copyright": "2c447817698777e3b2365a5afe2a58ececb85367dfdf0ea2c0df49add90e93eb",
+    "licenses/libbrotli1-amd64/copyright": "24a64e5bb83d0960d1835696a1e23c0896ad6055b0ca47c66ab0eb9a766324b1",
+    "licenses/libbsd0-amd64/copyright": "3761714adb9c45fa588b77b372d6e75dcc9e6822cc2d6baa712007241aec714e",
+    "licenses/libcairo2-amd64/copyright": "e4dfd72c31eeb9054ea6fcbf7838cc3eb8058ffbc1b297811540cf60be070196",
+    "licenses/libdatrie1-amd64/copyright": "1169f159b101610f58bdc54949c153de129ef8363294f532f45912de9f94b69c",
+    "licenses/libexpat1-amd64/copyright": "60919fe1a156395ff14511bb6ff79756c50ade2fff59ac60c9bae1d8a7fe6292",
+    "licenses/libffi8-amd64/copyright": "7258c8acc378030d8dbe1fcdf394e915769fa31dcbaf3d2991d9a79891f3bcdc",
+    "licenses/libfontconfig1-amd64/copyright": "b215a61cdd3e62b5b17cc28b1852c78acb3dd38be0fb30706f7efc050dba91db",
+    "licenses/libfreetype6-amd64/copyright": "992b869abf2c114288dafb51c37f19c0afc3455477b9d589371d45ad214a8b07",
+    "licenses/libfribidi0-amd64/copyright": "39000badbcd15a4a144cfa2d2f0d906d4d9183f42350e8193ac775baded86b7c",
+    "licenses/libglib2.0-0-amd64/copyright": "607a2dbcf41b82733bc93345da5470995a7f80515774fbabc4689158fae956c2",
+    "licenses/libgraphite2-3-amd64/copyright": "a33017ba0308c41bdbde4751bff349ab7b26af45fadbb1e3e7ac67c372985572",
+    "licenses/libharfbuzz0b-amd64/copyright": "f04e7be76a1d2660b23bd0fbe9570fbf3e5beb2b657840410c08f08170b57172",
+    "licenses/libmd0-amd64/copyright": "4365ef6255ad553fce69dd4bc0e093472c5d0e41b8ea493a545cc926ce171aa6",
+    "licenses/libmount1-amd64/copyright": "2c447817698777e3b2365a5afe2a58ececb85367dfdf0ea2c0df49add90e93eb",
+    "licenses/libpango-1.0-0-amd64/copyright": "c0aef71da2cfce299d16c584cdde7c862c10996ee97f919dc91631bd9e7d0bc5",
+    "licenses/libpangocairo-1.0-0-amd64/copyright": "c0aef71da2cfce299d16c584cdde7c862c10996ee97f919dc91631bd9e7d0bc5",
+    "licenses/libpangoft2-1.0-0-amd64/copyright": "c0aef71da2cfce299d16c584cdde7c862c10996ee97f919dc91631bd9e7d0bc5",
+    "licenses/libpcre2-8-0-amd64/copyright": "f65dae37239e4d61a1bdeaf2ded76b8569d012a054aa042233b78615e7a83210",
+    "licenses/libpcre3-amd64/copyright": "ac9276490d2fa167442ae1aae33926514ad10c8886baa40046c5e367fccc5938",
+    "licenses/libpixman-1-0-amd64/copyright": "1b3fb5690861e15ca4fd6640fd4def4b2576617942eec04b6fcb7d8bc6c4c9da",
+    "licenses/libpng16-16-amd64/copyright": "b2d88c45221e2016a5a0bb98406b45faf911f1aff87242eec12af05abae1de0a",
+    "licenses/libselinux1-amd64/copyright": "641806738b0c6a3d03168c2649e6b94205198bb66cd557e6bae3a20b71c9bb0b",
+    "licenses/libthai0-amd64/copyright": "016c3098ec29a08639005f6b9cd7519764e7627392eac3d87f2ea7488ce290e5",
+    "licenses/libuuid1-amd64/copyright": "2c447817698777e3b2365a5afe2a58ececb85367dfdf0ea2c0df49add90e93eb",
+    "licenses/libx11-6-amd64/copyright": "0b380a7fd5b2228f26e9585e56f14812efd3350f3df307507d2bc055dfd8de3e",
+    "licenses/libxau6-amd64/copyright": "118dd263a7b91c8f21c489f949bf13281dff9e766deea92b829dac4dce66601a",
+    "licenses/libxcb-render0-amd64/copyright": "4f7cb9db6bf6542f5417e3d674c780d3a5fd12291a54d63054fb576ee0cfae80",
+    "licenses/libxcb-shm0-amd64/copyright": "4f7cb9db6bf6542f5417e3d674c780d3a5fd12291a54d63054fb576ee0cfae80",
+    "licenses/libxcb1-amd64/copyright": "4f7cb9db6bf6542f5417e3d674c780d3a5fd12291a54d63054fb576ee0cfae80",
+    "licenses/libxdmcp6-amd64/copyright": "1bcbb50f8603fe8b86d330bfa460b772ea04fbd3c70e4499f0768b5340b9fd6e",
+    "licenses/libxext6-amd64/copyright": "bc57e445ca1d9fe082c8d54189dd411ff26caa8552c9c63d44ea06a982f32124",
+    "licenses/libxrender1-amd64/copyright": "ed2a78123a5076b4f11da38cb1ffb85b5cb9fdc26b5746c517b1d7e7a9029704",
+    "licenses/pele.el.txt": "fc71e4d88710eeec8a27e90eadb475aa48af6c58c7c3c852a5a500d2340d0310",
+    "licenses/pele.txt": "311bccc30de6f7b9cbfb64232bb0c911ccb2191abe316550813ae25b2c7925b9",
+    "licenses/quickjs.txt": "598fd7fc928e4350abce36e337ba5a1346923c5c692f5be92c3d8e29ddd7c18d",
+    "licenses/zlib1g-amd64/copyright": "d77204eee882807240f6351c4f5ae2a4bcdb5b773ff77d10647b9b66b826b2fb",
+    "pele-native.so": "21bfee54e6eb1b4e6e7ca72daaaaceb9594d748b8360ceaea340a134e916745c"
+  }
+}

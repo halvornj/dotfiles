@@ -8,7 +8,10 @@ inspired by JaKoolit and ML4W
 - hyprcursor
 - rofi
 - gdm (for startup splash)
-- clipman?
+- clipman
+- wl-clipboard
+- wtype
+- swaync
 - hyprshot (screenshots)
 
 ## notes

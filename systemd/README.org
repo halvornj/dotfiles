@@ -1,0 +1,5 @@
+* systemD
+This part of the config contains /some/ of the services that i might want to share across different machines.
+
+*Important*: Do not stow these unless you know each of the services, and actually need them. The other dotfiles are fair game (emacs, nvim etc.), but these can actually mess things up.
+
